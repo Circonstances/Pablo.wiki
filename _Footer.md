@@ -4,6 +4,6 @@ Bienvenue sur le wiki de Pablo
 
 [Plan de développement ](https://github.com/Circonstances/Pablo/blob/main/Documentation%20PDD.pdf)
 
-[Plan de tests](https://github.com/Circonstances/Pablo/blob/main/Plan%20de%20test.pdf)
+[Plan de tests](https://github.com/Circonstances/Pablo/blob/main/Plan%20de%20tests.pdf)
 
 [Rendu du projet](https://github.com/Circonstances/Pablo/blob/main/Rapport%20Projet.pdf)
